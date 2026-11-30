@@ -1,21 +1,21 @@
 # Discovery report
 
-Generated: 2026-11-06T11:45:46.279Z
+Generated: 2026-11-30T15:54:55.635Z
 
 ## Results
 
-- Unique repos seen: **12213**
-- Written to `data/discovered.json`: **4857**
-- Dropped: 7356
-- Hidden gem candidates: 230
-- Median stars: 1,402
+- Unique repos seen: **12190**
+- Written to `data/discovered.json`: **3820**
+- Dropped: 8370
+- Hidden gem candidates: 223
+- Median stars: 2,104
 - Engine: GraphQL
-- GraphQL: 1155 requests, 1154 points used
+- GraphQL: 1301 requests, 1295 points used
 - REST: 0 requests
 
 ## Filters applied
 
-- Stars >= 500, or >= 200 for a hidden gem scoring >= 0.8
+- Stars >= 500, or >= 200 for a hidden gem scoring >= 0.92
 - Not a fork, not archived, not disabled
 - Has a licence GitHub can resolve to an SPDX id, and a description
 - Pushed within 365 days, created more than 180 days ago
@@ -23,287 +23,267 @@ Generated: 2026-11-06T11:45:46.279Z
 - Excluded: awesome-lists, tutorials, courses, books, dotfiles, interview prep,
   research, demos, boilerplates, and vendor SDKs
 
-## Correction applied after this run
-
-The run finished flagging **2,535 of 4,857** entries as hidden gems — 52% of the
-catalogue, which makes the label worthless. The thresholds were set against a
-39-repo catalogue and did not survive contact with a real one. Measured across
-these 4,906 entries:
-
-| | p25 | p50 | p75 | p90 | p95 |
-| --- | --- | --- | --- | --- | --- |
-| quality score | – | 0.905 | 0.937 | 0.964 | 0.981 |
-| stars | 610 | 1,434 | 4,634 | 13,563 | – |
-
-So the old rule was broken in two ways at once: a 0.80 score floor sits *below
-the median*, and a 200–2,000 star band straddles the median star count.
-
-Recalibrated to **200–1,000 stars and score >= 0.92**, which flags 230
-entries (4.7%) — below-median adoption,
-above-median quality. The flag was recomputed in place; nothing else changed.
-
 ## Per category
 
 | Category | Primary | Also tagged | Gems |
 | --- | --- | --- | --- |
-| AI & ML | 866 | 186 | 357 |
-| SaaS Development | 248 | 83 | 149 |
-| Authentication & Security | 313 | 26 | 186 |
-| Marketing & SEO | 182 | 43 | 115 |
-| CRM & Sales | 83 | 27 | 60 |
-| Analytics & BI | 386 | 110 | 200 |
-| Infrastructure & DevOps | 833 | 170 | 466 |
-| E-commerce | 86 | 9 | 51 |
-| Customer Support | 154 | 91 | 103 |
-| Productivity & Automation | 470 | 103 | 250 |
-| Design & UI Components | 130 | 87 | 74 |
-| Databases | 555 | 92 | 264 |
-| Developer Tools | 551 | 130 | 260 |
+| AI & ML | 658 | 176 | 33 |
+| SaaS Development | 201 | 68 | 6 |
+| Authentication & Security | 254 | 18 | 11 |
+| Marketing & SEO | 134 | 32 | 14 |
+| CRM & Sales | 55 | 25 | 1 |
+| Analytics & BI | 279 | 96 | 16 |
+| Infrastructure & DevOps | 655 | 118 | 46 |
+| E-commerce | 68 | 10 | 3 |
+| Customer Support | 115 | 74 | 6 |
+| Productivity & Automation | 365 | 84 | 26 |
+| Design & UI Components | 117 | 72 | 11 |
+| Databases | 437 | 78 | 16 |
+| Developer Tools | 482 | 104 | 34 |
 
 ## Drops by reason
 
 | Reason | Count |
 | --- | --- |
-| no licence GitHub can resolve | 2103 |
-| founder relevance below 0.4 | 2009 |
-| under 500 stars, and not a gem candidate | 699 |
-| created less than 180 days ago | 635 |
-| reads as something you study, not something you run | 465 |
-| name looks like a list, course, template, or SDK | 457 |
-| description is not mostly Latin script | 352 |
-| description looks like a list, course, template, or SDK | 332 |
-| carries an excluded topic | 222 |
+| no licence GitHub can resolve | 2058 |
+| founder relevance below 0.4 | 2011 |
+| under 500 stars, and not a gem candidate | 1686 |
+| created less than 180 days ago | 715 |
+| name looks like a list, course, template, or SDK | 465 |
+| reads as something you study, not something you run | 445 |
+| description is not mostly Latin script | 367 |
+| description looks like a list, course, template, or SDK | 329 |
+| carries an excluded topic | 216 |
 | already in repos.json | 45 |
-| no description | 29 |
-| quality score below 0.55 | 7 |
-| no push in 365 days | 1 |
+| no description | 26 |
+| quality score below 0.55 | 5 |
+| no push in 365 days | 2 |
 
 ## Sample of what was dropped
 
-### no licence GitHub can resolve (2103)
+### no licence GitHub can resolve (2058)
 
-- `aj-geddes/claude-code-bmad-skills`
-- `quchangle1/LLM-Tool-Survey`
-- `SeekingDream/Static-to-Dynamic-LLMEval`
-- `xr843/Master-skill`
-- `jhljx/RecSys-Industrial-Book`
-- `OmniJev/awesome-jev-gallery`
-- `wangtunan/blog`
-- `haddock-development/claude-reflect-system`
-- `java-ai-tech/spring-ai-summary`
-- `IvanCampos/Foundation-Models-Playgrounds`
-- `zhuhanqing/APOLLO`
-- `ScrapeGraphAI/toonify`
-- ...and 2091 more
+- `qingchencloud/clawpanel`
+- `luo-junyu/Awesome-Agent-Papers`
+- `jgravelle/jcodemunch-mcp`
+- `spcl/graph-of-thoughts`
+- `neavo/LinguaGacha`
+- `liyupi/yu-ai-agent`
+- `automata/aicodeguide`
+- `wquguru/nof0`
+- `ddalcu/mlx-serve`
+- `yibie/awesome-jev`
+- `MiniMax-AI/MiniMax-M2`
+- `Significant-Gravitas/AutoGPT`
+- ...and 2046 more
 
-### founder relevance below 0.4 (2009)
+### founder relevance below 0.4 (2011)
 
-- `Kurama622/llm.nvim`
-- `agent-sh/agnix`
-- `symgraph/IDAssist`
-- `ggml-org/llama.vim`
-- `microsoft/TypeChat`
 - `andretietz/retroauth`
-- `marcominerva/SimpleAuthentication`
-- `flask-extensions/Flask-SimpleLogin`
+- `microsoft/TypeChat`
+- `antirez/gguf-tools`
 - `ramosbugs/openidconnect-rs`
+- `nestjs/passport`
+- `Kurama622/llm.nvim`
 - `codemagic-ci-cd/cli-tools`
 - `k8sgpt-ai/k8sgpt-operator`
+- `darksworm/argonaut`
 - `microsoft/PSRule`
-- ...and 1997 more
+- `tractr/directus-sync`
+- `pbi-tools/pbi-tools`
+- ...and 1999 more
 
-### under 500 stars, and not a gem candidate (699)
+### under 500 stars, and not a gem candidate (1686)
 
-- `withcatai/catai`
-- `AlexAnys/opencrew`
-- `THU-SI/Spatial-MLLM`
-- `eidolon-ai/eidolon`
-- `Claw-Company/clawcompany`
-- `smkalami/prompt-decorators`
-- `antgroup/Agentar-Scale-SQL`
-- `lone-cloud/gerbil`
-- `AI-Hypercomputer/JetStream`
-- `op7418/Claude-to-IM`
-- `hiDaDeng/cntext`
-- `aiming-lab/AutoHarness`
-- ...and 687 more
+- `weibocom/rill-flow`
+- `bujiio/buji-pac4j`
+- `curveball/a12n-server`
+- `sse-secure-systems/connaisseur`
+- `spatie/laravel-passkeys`
+- `blowdart/idunno.Authentication`
+- `cesargb/laravel-magiclink`
+- `spatie/laravel-login-link`
+- `multiOTP/multiotp`
+- `cmackenzie1/torii-rs`
+- `juanifioren/django-oidc-provider`
+- `gotgenes/pi-anthropic-auth`
+- ...and 1674 more
 
-### created less than 180 days ago (635)
+### created less than 180 days ago (715)
 
-- `strands-agents/box`
-- `simonlin1212/investment-news`
-- `tudoumashu/ai-memory-skillpack`
-- `Cygnux-Labs/Tracekit`
-- `SuperJJ007/CSSwitch`
-- `flohoeller/affectui`
-- `FrigadeHQ/hob`
-- `taovc/pr-cockpit`
-- `HRuiCcc/RuiC-oc-ferry`
-- `walidboulanouar/awesome-jev-use-cases`
-- `chiennv2000/orthrus`
-- `Yinsongxu/LLM2Jev`
-- ...and 623 more
+- `sybil-solutions/inference-optimisation-skill`
+- `EthanYoQ/Pagekin`
+- `pierridotite/mobile-agent-testers`
+- `Ephemeral-AI-Lab/layerfs`
+- `xzf-thu/VoiceMem`
+- `google/mantis`
+- `opensetlabs/openset-llm`
+- `N1nEmAn/sapper-v2`
+- `DietrichGebert/ponytail`
+- `mdiri-ai/SoduWork`
+- `deeplethe/utopia`
+- `rome-os/rome`
+- ...and 703 more
 
-### reads as something you study, not something you run (465)
+### name looks like a list, course, template, or SDK (465)
 
-- `agent-next/polymarket-paper-trader`
-- `baby-llm/baby-agent`
-- `HUST-AI-HYZ/MemoryAgentBench`
-- `baidu-baige/LoongFlow`
-- `candle-org/step_into_llm`
-- `Kenza-AI/sagify`
-- `neuml/annotateai`
-- `AMAP-ML/Tree-GRPO`
-- `foundation-interface/graphologue`
-- `ethiack/ai4eh`
-- `RUC-NLPIR/FinSight`
-- `psmarter/mini-infer`
+- `wassim249/fastapi-langgraph-agent-production-ready-template`
+- `hydropix/TranslateBooksWithLLMs`
+- `mlabonne/llm-course`
+- `Authing/authing-js-sdk`
+- `watscho/express-graphql-mongodb-boilerplate`
+- `auth0-samples/auth0-vue-samples`
+- `kyrolabs/awesome-langchain`
+- `yzhao062/anomaly-detection-resources`
+- `ai-boost/awesome-prompts`
+- `strands-agents/harness-sdk`
+- `WenyuChiou/awesome-agentic-ai-zh`
+- `dalisoft/awesome-hosting`
 - ...and 453 more
 
-### name looks like a list, course, template, or SDK (457)
+### reads as something you study, not something you run (445)
 
-- `githubnext/awesome-continuous-ai`
-- `langgptai/awesome-gemini-prompts`
-- `coree/awesome-rag`
-- `OpenRouterTeam/openrouter-examples`
-- `baidubce/bce-qianfan-sdk`
-- `w95/awesome-claude-corporate-skills`
-- `NeuZhou/awesome-ai-anatomy`
-- `Zefan-Cai/Awesome-LLM-KV-Cache`
-- `DavidZWZ/Awesome-RAG-Reasoning`
-- `amitshekhariitbhu/machine-learning-interview-questions`
-- `gyunggyung/AGI-Papers`
-- `CelaDaniel/free-ai-resources-x`
-- ...and 445 more
+- `EmbeddedLLM/JamAIBase`
+- `icereed/paperless-gpt`
+- `iamsrikanthnani/pluely`
+- `TNT-Likely/PanWatch`
+- `affaan-m/ECC`
+- `TauricResearch/TradingAgents`
+- `paperclipai/paperclip`
+- `bytedance/deer-flow`
+- `paperless-ngx/paperless-ngx`
+- `louisfb01/start-llms`
+- `HUST-AI-HYZ/MemoryAgentBench`
+- `juyterman1000/entroly`
+- ...and 433 more
 
-### description is not mostly Latin script (352)
+### description is not mostly Latin script (367)
 
-- `aahl/mcp-aktools`
-- `DjangoPeng/GitHubSentinel`
-- `Golden-Promise/vscode-cc-switch`
-- `599yongyang/DatasetLoom`
-- `tedhappy/ragflow-admin`
-- `FunnySaltyFish/Better-Ruozhiba`
-- `mtkresearch/BreezeApp`
-- `little51/llm-dev`
-- `FutureUnreal/What-to-eat-today`
-- `livehl/aimirror`
-- `XBigRoad/prompt-optimizer-studio`
+- `Windy3f3f3f3f/claude-code-from-scratch`
+- `liyupi/code-nav`
+- `harry0703/MoneyPrinterTurbo`
+- `sansan0/TrendRadar`
+- `bojieli/ai-agent-book`
+- `jeecgboot/JeecgBoot`
+- `shaxiu/XianyuAutoAgent`
+- `WangRongsheng/awesome-LLM-resources`
+- `ziwenhahaha/daily-paper-reader`
 - `mymagicpower/AIAS`
-- ...and 340 more
+- `datawhalechina/self-llm`
+- `luhengshiwo/LLMForEverybody`
+- ...and 355 more
 
-### description looks like a list, course, template, or SDK (332)
+### description looks like a list, course, template, or SDK (329)
 
-- `ahpxex/read-aware`
-- `NishkarshRaj/100DaysofMLCode`
-- `anakin87/qwen-scheduler-grpo`
-- `upstash/rag-chat`
-- `jmont-dev/ollama-hpp`
-- `arorarishi/Prompt-Engineering-Jumpstart`
-- `umbertogriffo/rag-chatbot`
-- `IBM/mcp`
-- `DemonDamon/AgenticX`
-- `NVIDIA/cuvs`
+- `junobuild/juno`
 - `Exorust/TorchLeet`
 - `kayba-ai/agentic-context-engine`
-- ...and 320 more
+- `rohitg00/ai-engineering-from-scratch`
+- `auth0/Auth0.swift`
+- `parse-community/Parse-Swift`
+- `poloclub/transformer-explainer`
+- `AgileRL/AgileRL`
+- `jeremykenedy/laravel-spa`
+- `wagnerdelima/drf-social-oauth2`
+- `auth0/laravel-auth0`
+- `cohesion-org/deepseek-go`
+- ...and 317 more
 
-### carries an excluded topic (222)
+### carries an excluded topic (216)
 
-- `aicademyorg/AIcademy`
-- `onlyphantom/llm-python`
-- `superiorlu/AITreasureBox`
-- `HeyNina101/generative_ai_project`
-- `thiswillbeyourgithub/AnkiAIUtils`
-- `sangrokjung/claude-forge`
-- `zkywsg/Daily-LLM`
 - `wanikua/danghuangshang`
-- `agentuniverse-ai/agentUniverse`
-- `samchon/nestia`
+- `shareAI-lab/learn-claude-code`
 - `google/adk-go`
 - `qualcomm/GenieX`
-- ...and 210 more
+- `FlorianBruniaux/claude-code-ultimate-guide`
+- `duo-labs/webauthn.io`
+- `handbook-academy/engineering-handbook`
+- `superiorlu/AITreasureBox`
+- `onlyphantom/llm-python`
+- `deusyu/translate-book`
+- `unlayer/angular-email-editor`
+- `unlayer/react-email-editor`
+- ...and 204 more
 
 ### already in repos.json (45)
 
+- `appwrite/appwrite`
+- `surrealdb/surrealdb`
 - `ollama/ollama`
 - `huggingface/transformers`
 - `langchain-ai/langchain`
-- `appwrite/appwrite`
-- `surrealdb/surrealdb`
 - `nextauthjs/next-auth`
-- `espocrm/espocrm`
 - `knadh/listmonk`
 - `mautic/mautic`
+- `espocrm/espocrm`
 - `twentyhq/twenty`
 - `krayin/laravel-crm`
 - `grafana/grafana`
 - ...and 33 more
 
-### no description (29)
+### no description (26)
 
-- `Tencent-Hunyuan/ArtifactsBenchmark`
-- `pandolia/easy-service`
-- `elastic/apm-agent-nodejs`
-- `elastic/apm-server`
+- `blogminhquy/javis-os`
+- `Surajmaurya1/easyui`
 - `yy0931/sqlite3-editor`
 - `consta-design-system/uikit`
 - `bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI`
-- `antflydb/antfly`
 - `mindscale-noah/MindMemOS`
-- `Surajmaurya1/easyui`
 - `elastic/mcp-server-elasticsearch`
 - `hashicorp-education/learn-terraform-provision-eks-cluster`
-- ...and 17 more
+- `intel/ScalableVectorSearch`
+- `elastic/elastic-charts`
+- `FlowFuse/node-red-dashboard`
+- `marius00/iagd`
+- ...and 14 more
 
-### quality score below 0.55 (7)
+### quality score below 0.55 (5)
 
-- `snok/django-auth-adfs`
 - `cevoaustralia/aws-google-auth`
 - `stanford-mast/nn_dataflow`
-- `peter-wangxu/persist-queue`
 - `Sammyjo20/lasso`
 - `Mixaill/FakePDB`
 - `alephdata/aleph`
 
-### no push in 365 days (1)
+### no push in 365 days (2)
 
-- `FairyFali/SLMs-Survey`
+- `life4/deal`
+- `sdl60660/river-runner`
 
 ## Highest ranked entries kept
 
 | Repo | Stars | Score | Category |
 | --- | --- | --- | --- |
-| `louislam/uptime-kuma` | 93,311 | 1.00 | Infrastructure & DevOps |
-| `koala73/worldmonitor` | 90,256 | 1.00 | Analytics & BI |
-| `netdata/netdata` | 81,293 | 1.00 | Infrastructure & DevOps |
-| `unslothai/unsloth` | 79,102 | 1.00 | AI & ML |
-| `headroomlabs-ai/headroom` | 78,981 | 1.00 | AI & ML |
-| `AppFlowy-IO/AppFlowy` | 78,289 | 1.00 | Productivity & Automation |
-| `apache/superset` | 75,433 | 1.00 | Analytics & BI |
-| `Mintplex-Labs/anything-llm` | 67,999 | 1.00 | AI & ML |
-| `ZhuLinsen/daily_stock_analysis` | 67,628 | 1.00 | AI & ML |
-| `usememos/memos` | 64,312 | 1.00 | Infrastructure & DevOps |
-| `upstash/context7` | 64,273 | 1.00 | AI & ML |
-| `makeplane/plane` | 62,063 | 1.00 | Productivity & Automation |
-| `pathwaycom/serviette` | 58,725 | 1.00 | AI & ML |
-| `nexu-io/open-design` | 1,06,221 | 1.00 | Design & UI Components |
-| `run-llama/llama_index` | 52,830 | 1.00 | AI & ML |
-| `HKUDS/nanobot` | 49,875 | 1.00 | Infrastructure & DevOps |
-| `AstrBotDevs/AstrBot` | 46,223 | 1.00 | AI & ML |
-| `payloadcms/payload` | 45,692 | 1.00 | SaaS Development |
-| `ColorlibHQ/AdminLTE` | 45,675 | 1.00 | SaaS Development |
-| `The-Vibe-Company/quivr` | 39,634 | 1.00 | AI & ML |
-| `apache/airflow` | 47,389 | 0.98 | Productivity & Automation |
-| `TriliumNext/Trilium` | 38,723 | 0.99 | Infrastructure & DevOps |
-| `google-ai-edge/mediapipe` | 37,581 | 0.99 | AI & ML |
-| `agentscope-ai/QwenPaw` | 37,418 | 0.99 | AI & ML |
-| `1Panel-dev/1Panel` | 37,379 | 0.99 | Infrastructure & DevOps |
-| `dgtlmoon/changedetection.io` | 35,581 | 0.99 | Infrastructure & DevOps |
-| `alibaba/nacos` | 33,500 | 0.99 | Infrastructure & DevOps |
-| `Zackriya-Solutions/meetily` | 32,479 | 0.99 | AI & ML |
-| `filamentphp/filament` | 32,429 | 0.99 | Marketing & SEO |
-| `googleworkspace/cli` | 32,141 | 0.99 | Productivity & Automation |
+| `louislam/uptime-kuma` | 95,050 | 1.00 | Infrastructure & DevOps |
+| `koala73/worldmonitor` | 91,359 | 1.00 | Analytics & BI |
+| `netdata/netdata` | 81,712 | 1.00 | Infrastructure & DevOps |
+| `headroomlabs-ai/headroom` | 81,192 | 1.00 | AI & ML |
+| `unslothai/unsloth` | 80,544 | 1.00 | AI & ML |
+| `AppFlowy-IO/AppFlowy` | 79,797 | 1.00 | Productivity & Automation |
+| `apache/superset` | 75,747 | 1.00 | Analytics & BI |
+| `ZhuLinsen/daily_stock_analysis` | 75,482 | 1.00 | AI & ML |
+| `Mintplex-Labs/anything-llm` | 68,787 | 1.00 | AI & ML |
+| `upstash/context7` | 65,685 | 1.00 | AI & ML |
+| `usememos/memos` | 64,802 | 1.00 | Infrastructure & DevOps |
+| `makeplane/plane` | 63,494 | 1.00 | Productivity & Automation |
+| `pathwaycom/serviette` | 58,660 | 1.00 | AI & ML |
+| `nexu-io/open-design` | 110,346 | 1.00 | Design & UI Components |
+| `run-llama/llama_index` | 53,084 | 1.00 | AI & ML |
+| `HKUDS/nanobot` | 50,460 | 1.00 | Infrastructure & DevOps |
+| `AstrBotDevs/AstrBot` | 47,773 | 1.00 | AI & ML |
+| `payloadcms/payload` | 46,063 | 1.00 | SaaS Development |
+| `ColorlibHQ/AdminLTE` | 45,721 | 1.00 | SaaS Development |
+| `CherryHQ/cherry-studio` | 53,993 | 0.98 | AI & ML |
+| `The-Vibe-Company/quivr` | 39,666 | 1.00 | AI & ML |
+| `apache/airflow` | 47,762 | 0.98 | Productivity & Automation |
+| `TriliumNext/Trilium` | 39,181 | 0.99 | Infrastructure & DevOps |
+| `agentscope-ai/QwenPaw` | 38,339 | 0.99 | AI & ML |
+| `google-ai-edge/mediapipe` | 37,954 | 0.99 | AI & ML |
+| `1Panel-dev/1Panel` | 37,558 | 0.99 | Infrastructure & DevOps |
+| `dgtlmoon/changedetection.io` | 36,146 | 0.99 | Infrastructure & DevOps |
+| `alibaba/nacos` | 33,548 | 0.99 | Infrastructure & DevOps |
+| `Zackriya-Solutions/meetily` | 33,154 | 0.99 | AI & ML |
+| `filamentphp/filament` | 32,610 | 0.99 | Marketing & SEO |
 
 ## What is stored
 

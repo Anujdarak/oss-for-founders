@@ -22,14 +22,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 186044,
-      "forks": 18918,
+      "stars": 188610,
+      "forks": 19300,
       "language": "Go",
       "license": "MIT",
-      "openIssues": 4585,
-      "pushedAt": "2026-11-06T02:08:23Z",
+      "openIssues": 4867,
+      "pushedAt": "2026-11-29T18:03:39Z",
       "createdAt": "2023-06-26T19:39:32Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 658928958,
     "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4",
@@ -67,14 +67,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 168574,
-      "forks": 35124,
+      "stars": 169431,
+      "forks": 35342,
       "language": "Python",
       "license": "Apache-2.0",
-      "openIssues": 1053,
-      "pushedAt": "2026-11-06T04:10:39Z",
+      "openIssues": 1244,
+      "pushedAt": "2026-11-30T15:37:27Z",
       "createdAt": "2018-10-29T13:56:00Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 155220641,
     "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?v=4",
@@ -112,14 +112,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 149100,
-      "forks": 25084,
+      "stars": 150186,
+      "forks": 25215,
       "language": "Python",
       "license": "MIT",
-      "openIssues": 712,
-      "pushedAt": "2026-11-06T01:57:42Z",
+      "openIssues": 795,
+      "pushedAt": "2026-11-30T08:21:22Z",
       "createdAt": "2022-10-17T02:58:36Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 552661142,
     "avatarUrl": "https://avatars.githubusercontent.com/u/126733545?v=4",
@@ -157,14 +157,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 114588,
-      "forks": 15761,
+      "stars": 115662,
+      "forks": 15105,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "openIssues": 1187,
-      "pushedAt": "2026-11-06T05:10:46Z",
+      "openIssues": 1370,
+      "pushedAt": "2026-11-30T15:39:15Z",
       "createdAt": "2019-10-12T05:56:49Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 214587193,
     "avatarUrl": "https://avatars.githubusercontent.com/u/54469796?v=4",
@@ -202,14 +202,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 57871,
-      "forks": 5836,
+      "stars": 58671,
+      "forks": 5915,
       "language": "TypeScript",
       "license": "BSD-3-Clause",
-      "openIssues": 745,
-      "pushedAt": "2026-11-06T05:19:26Z",
+      "openIssues": 636,
+      "pushedAt": "2026-11-30T15:38:43Z",
       "createdAt": "2019-04-08T16:36:25Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 180190854,
     "avatarUrl": "https://avatars.githubusercontent.com/u/25003669?v=4",
@@ -247,13 +247,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 38725,
-      "forks": 4994,
+      "stars": 38768,
+      "forks": 4992,
       "language": "TypeScript",
-      "openIssues": 367,
-      "pushedAt": "2026-11-06T03:09:58Z",
+      "openIssues": 357,
+      "pushedAt": "2026-11-30T15:19:27Z",
       "createdAt": "2012-12-12T01:35:36Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 7122594,
     "avatarUrl": "https://avatars.githubusercontent.com/u/15967950?v=4",
@@ -286,14 +286,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 37722,
-      "forks": 9151,
+      "stars": 38135,
+      "forks": 9271,
       "language": "Java",
       "license": "Apache-2.0",
-      "openIssues": 3453,
-      "pushedAt": "2026-11-06T04:54:10Z",
+      "openIssues": 3683,
+      "pushedAt": "2026-11-30T13:48:31Z",
       "createdAt": "2013-07-02T13:38:51Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 11125589,
     "avatarUrl": "https://avatars.githubusercontent.com/u/4921466?v=4",
@@ -331,14 +331,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 28375,
-      "forks": 4023,
+      "stars": 28391,
+      "forks": 4027,
       "language": "TypeScript",
       "license": "ISC",
-      "openIssues": 603,
+      "openIssues": 612,
       "pushedAt": "2026-07-22T19:42:19Z",
       "createdAt": "2018-01-27T12:28:16Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 119162419,
     "avatarUrl": "https://avatars.githubusercontent.com/u/67470890?v=4",
@@ -376,14 +376,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 13947,
-      "forks": 1213,
+      "stars": 14011,
+      "forks": 1226,
       "language": "Go",
       "license": "Apache-2.0",
-      "openIssues": 239,
+      "openIssues": 242,
       "pushedAt": "2026-07-29T09:30:37Z",
       "createdAt": "2018-05-29T16:09:37Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 135321861,
     "avatarUrl": "https://avatars.githubusercontent.com/u/25334553?v=4",
@@ -421,14 +421,14 @@
     "isEditorPick": false,
     "isHiddenGem": true,
     "stats": {
-      "stars": 24167,
-      "forks": 2753,
+      "stars": 24521,
+      "forks": 2845,
       "language": "Go",
       "license": "AGPL-3.0",
-      "openIssues": 69,
-      "pushedAt": "2026-11-04T02:08:21Z",
+      "openIssues": 60,
+      "pushedAt": "2026-11-30T10:50:11Z",
       "createdAt": "2019-06-26T05:08:39Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 193833307,
     "avatarUrl": "https://avatars.githubusercontent.com/u/547147?v=4",
@@ -466,13 +466,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 10943,
-      "forks": 3530,
+      "stars": 11144,
+      "forks": 3579,
       "language": "PHP",
-      "openIssues": 353,
-      "pushedAt": "2026-11-05T21:19:31Z",
+      "openIssues": 384,
+      "pushedAt": "2026-11-30T15:00:08Z",
       "createdAt": "2013-08-19T00:36:28Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 12204147,
     "avatarUrl": "https://avatars.githubusercontent.com/u/5257677?v=4",
@@ -505,14 +505,14 @@
     "isEditorPick": false,
     "isHiddenGem": true,
     "stats": {
-      "stars": 4932,
-      "forks": 182,
+      "stars": 4972,
+      "forks": 184,
       "language": "JavaScript",
       "license": "MIT",
-      "openIssues": 32,
-      "pushedAt": "2026-10-27T03:50:57Z",
+      "openIssues": 24,
+      "pushedAt": "2026-11-24T16:19:00Z",
       "createdAt": "2021-10-31T07:14:30Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 423079536,
     "avatarUrl": "https://avatars.githubusercontent.com/u/5326365?v=4",
@@ -550,13 +550,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 60521,
-      "forks": 9977,
+      "stars": 61700,
+      "forks": 10244,
       "language": "TypeScript",
-      "openIssues": 159,
-      "pushedAt": "2026-11-06T01:55:58Z",
+      "openIssues": 165,
+      "pushedAt": "2026-11-30T15:39:25Z",
       "createdAt": "2022-12-01T13:04:40Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 572984571,
     "avatarUrl": "https://avatars.githubusercontent.com/u/119600397?v=4",
@@ -594,14 +594,14 @@
     "isEditorPick": false,
     "isHiddenGem": true,
     "stats": {
-      "stars": 24113,
-      "forks": 1681,
+      "stars": 24233,
+      "forks": 1708,
       "language": "PHP",
       "license": "MIT",
-      "openIssues": 116,
-      "pushedAt": "2026-11-05T14:44:46Z",
+      "openIssues": 127,
+      "pushedAt": "2026-11-30T00:40:37Z",
       "createdAt": "2021-06-05T14:18:48Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 374132359,
     "avatarUrl": "https://avatars.githubusercontent.com/u/86250863?v=4",
@@ -639,14 +639,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 3551,
-      "forks": 1021,
+      "stars": 3686,
+      "forks": 1065,
       "language": "PHP",
       "license": "AGPL-3.0",
       "openIssues": 66,
-      "pushedAt": "2026-11-05T07:30:55Z",
+      "pushedAt": "2026-11-30T07:42:31Z",
       "createdAt": "2014-09-25T13:38:46Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 24459441,
     "avatarUrl": "https://avatars.githubusercontent.com/u/6860351?v=4",
@@ -684,13 +684,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 50194,
-      "forks": 6994,
+      "stars": 50679,
+      "forks": 7070,
       "language": "Clojure",
-      "openIssues": 4714,
-      "pushedAt": "2026-11-06T05:25:07Z",
+      "openIssues": 4960,
+      "pushedAt": "2026-11-30T15:34:43Z",
       "createdAt": "2015-02-02T19:25:47Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 30203935,
     "avatarUrl": "https://avatars.githubusercontent.com/u/10520629?v=4",
@@ -728,14 +728,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 39943,
-      "forks": 8488,
+      "stars": 40491,
+      "forks": 8706,
       "language": "TypeScript",
       "license": "MIT",
-      "openIssues": 149,
-      "pushedAt": "2026-11-04T20:46:57Z",
+      "openIssues": 150,
+      "pushedAt": "2026-11-29T02:50:36Z",
       "createdAt": "2020-07-17T07:59:00Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 280363952,
     "avatarUrl": "https://avatars.githubusercontent.com/u/105618662?v=4",
@@ -773,14 +773,14 @@
     "isEditorPick": true,
     "isHiddenGem": false,
     "stats": {
-      "stars": 29780,
-      "forks": 1935,
+      "stars": 29975,
+      "forks": 1952,
       "language": "Elixir",
       "license": "AGPL-3.0",
-      "openIssues": 47,
-      "pushedAt": "2026-11-05T21:16:25Z",
+      "openIssues": 53,
+      "pushedAt": "2026-11-30T15:18:56Z",
       "createdAt": "2018-12-04T22:33:36Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 160427405,
     "avatarUrl": "https://avatars.githubusercontent.com/u/54802774?v=4",
@@ -836,14 +836,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 65690,
-      "forks": 5936,
+      "stars": 67343,
+      "forks": 6144,
       "language": "PHP",
       "license": "Apache-2.0",
-      "openIssues": 243,
-      "pushedAt": "2026-11-05T22:50:19Z",
+      "openIssues": 47,
+      "pushedAt": "2026-11-30T14:22:15Z",
       "createdAt": "2021-01-25T20:54:01Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 332880689,
     "avatarUrl": "https://avatars.githubusercontent.com/u/60715044?v=4",
@@ -881,14 +881,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 65481,
-      "forks": 6309,
+      "stars": 65852,
+      "forks": 6328,
       "language": "Go",
       "license": "MIT",
-      "openIssues": 977,
-      "pushedAt": "2026-11-05T15:26:08Z",
+      "openIssues": 1033,
+      "pushedAt": "2026-11-30T06:38:06Z",
       "createdAt": "2015-09-13T19:04:02Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 42408804,
     "avatarUrl": "https://avatars.githubusercontent.com/u/14280338?v=4",
@@ -926,14 +926,14 @@
     "isEditorPick": false,
     "isHiddenGem": true,
     "stats": {
-      "stars": 32219,
-      "forks": 2099,
-      "language": "Shell",
+      "stars": 32246,
+      "forks": 2098,
+      "language": "Go",
       "license": "MIT",
-      "openIssues": 30,
-      "pushedAt": "2026-11-06T00:42:59Z",
+      "openIssues": 24,
+      "pushedAt": "2026-11-30T13:58:13Z",
       "createdAt": "2013-06-08T10:26:57Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 10567197,
     "avatarUrl": "https://avatars.githubusercontent.com/u/13455795?v=4",
@@ -971,13 +971,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 37103,
-      "forks": 5495,
+      "stars": 37526,
+      "forks": 5586,
       "language": "TypeScript",
-      "openIssues": 126,
-      "pushedAt": "2026-11-05T16:32:48Z",
+      "openIssues": 130,
+      "pushedAt": "2026-11-30T15:33:58Z",
       "createdAt": "2020-01-18T13:39:04Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 234739976,
     "avatarUrl": "https://avatars.githubusercontent.com/u/62591822?v=4",
@@ -1015,14 +1015,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 23511,
-      "forks": 6177,
+      "stars": 23621,
+      "forks": 6233,
       "language": "Python",
       "license": "BSD-3-Clause",
-      "openIssues": 304,
-      "pushedAt": "2026-11-05T15:32:38Z",
+      "openIssues": 321,
+      "pushedAt": "2026-11-30T14:08:11Z",
       "createdAt": "2013-02-12T16:46:39Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 8162715,
     "avatarUrl": "https://avatars.githubusercontent.com/u/13796165?v=4",
@@ -1060,13 +1060,13 @@
     "isEditorPick": false,
     "isHiddenGem": true,
     "stats": {
-      "stars": 8565,
-      "forks": 1544,
+      "stars": 8628,
+      "forks": 1570,
       "language": "TypeScript",
-      "openIssues": 246,
-      "pushedAt": "2026-11-05T19:10:39Z",
+      "openIssues": 217,
+      "pushedAt": "2026-11-30T15:36:08Z",
       "createdAt": "2018-06-11T14:29:20Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 136938012,
     "avatarUrl": "https://avatars.githubusercontent.com/u/39629390?v=4",
@@ -1104,13 +1104,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 38965,
-      "forks": 9483,
+      "stars": 40828,
+      "forks": 9950,
       "language": "Ruby",
-      "openIssues": 1606,
-      "pushedAt": "2026-11-06T04:57:20Z",
+      "openIssues": 1669,
+      "pushedAt": "2026-11-30T15:20:19Z",
       "createdAt": "2019-08-14T06:50:51Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 202291859,
     "avatarUrl": "https://avatars.githubusercontent.com/u/23416667?v=4",
@@ -1148,14 +1148,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 6081,
-      "forks": 1095,
+      "stars": 6160,
+      "forks": 1119,
       "language": "Ruby",
       "license": "AGPL-3.0",
-      "openIssues": 482,
-      "pushedAt": "2026-11-05T22:05:05Z",
+      "openIssues": 492,
+      "pushedAt": "2026-11-30T14:44:31Z",
       "createdAt": "2012-04-02T08:50:33Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 3898922,
     "avatarUrl": "https://avatars.githubusercontent.com/u/1380327?v=4",
@@ -1193,14 +1193,14 @@
     "isEditorPick": false,
     "isHiddenGem": true,
     "stats": {
-      "stars": 4641,
-      "forks": 744,
+      "stars": 4680,
+      "forks": 753,
       "language": "PHP",
       "license": "AGPL-3.0",
-      "openIssues": 18,
-      "pushedAt": "2026-11-06T04:13:06Z",
+      "openIssues": 13,
+      "pushedAt": "2026-11-30T04:28:44Z",
       "createdAt": "2018-06-22T17:08:50Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 138328462,
     "avatarUrl": "https://avatars.githubusercontent.com/u/152988407?v=4",
@@ -1238,13 +1238,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 209658,
-      "forks": 61380,
+      "stars": 212582,
+      "forks": 61710,
       "language": "TypeScript",
-      "openIssues": 1211,
-      "pushedAt": "2026-11-06T02:34:30Z",
+      "openIssues": 1344,
+      "pushedAt": "2026-11-30T15:39:28Z",
       "createdAt": "2019-06-22T09:24:21Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 193215554,
     "avatarUrl": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -1282,14 +1282,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 49725,
-      "forks": 15548,
+      "stars": 50500,
+      "forks": 15803,
       "language": "TypeScript",
       "license": "MIT",
-      "openIssues": 1606,
-      "pushedAt": "2026-11-03T21:35:09Z",
+      "openIssues": 1686,
+      "pushedAt": "2026-11-13T19:35:07Z",
       "createdAt": "2021-03-22T13:47:42Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 350360184,
     "avatarUrl": "https://avatars.githubusercontent.com/u/79145102?v=4",
@@ -1344,13 +1344,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 25393,
-      "forks": 4442,
+      "stars": 25802,
+      "forks": 4558,
       "language": "TypeScript",
-      "openIssues": 847,
-      "pushedAt": "2026-11-06T04:17:45Z",
+      "openIssues": 933,
+      "pushedAt": "2026-11-30T15:35:27Z",
       "createdAt": "2022-12-03T02:52:46Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 573661753,
     "avatarUrl": "https://avatars.githubusercontent.com/u/99494700?v=4",
@@ -1388,14 +1388,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 127460,
-      "forks": 11994,
+      "stars": 129521,
+      "forks": 11429,
       "language": "TypeScript",
       "license": "MIT",
-      "openIssues": 1785,
-      "pushedAt": "2026-11-05T16:47:13Z",
+      "openIssues": 1744,
+      "pushedAt": "2026-11-30T12:42:44Z",
       "createdAt": "2023-01-04T12:43:27Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 585146387,
     "avatarUrl": "https://avatars.githubusercontent.com/u/139895814?v=4",
@@ -1432,14 +1432,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 62122,
-      "forks": 4381,
+      "stars": 62947,
+      "forks": 4499,
       "language": "Clojure",
       "license": "MPL-2.0",
       "openIssues": 936,
-      "pushedAt": "2026-11-05T22:59:34Z",
+      "pushedAt": "2026-11-30T15:27:22Z",
       "createdAt": "2015-12-29T22:09:07Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 48769241,
     "avatarUrl": "https://avatars.githubusercontent.com/u/30179644?v=4",
@@ -1477,14 +1477,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 40713,
-      "forks": 3647,
+      "stars": 40760,
+      "forks": 3656,
       "language": "TypeScript",
       "license": "MIT",
-      "openIssues": 5,
-      "pushedAt": "2026-11-05T10:27:05Z",
+      "openIssues": 21,
+      "pushedAt": "2026-11-30T01:11:56Z",
       "createdAt": "2019-08-17T14:27:54Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 202890778,
     "avatarUrl": "https://avatars.githubusercontent.com/u/54212428?v=4",
@@ -1522,13 +1522,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 77196,
-      "forks": 25008,
+      "stars": 77815,
+      "forks": 24979,
       "language": "C",
-      "openIssues": 3101,
-      "pushedAt": "2026-11-06T05:20:17Z",
+      "openIssues": 3163,
+      "pushedAt": "2026-11-30T15:00:54Z",
       "createdAt": "2009-03-21T22:32:25Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 156018,
     "avatarUrl": "https://avatars.githubusercontent.com/u/1529926?v=4",
@@ -1566,14 +1566,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 50774,
-      "forks": 9226,
+      "stars": 51259,
+      "forks": 9348,
       "language": "C++",
       "license": "Apache-2.0",
-      "openIssues": 8815,
-      "pushedAt": "2026-11-06T05:19:27Z",
+      "openIssues": 9628,
+      "pushedAt": "2026-11-30T15:38:52Z",
       "createdAt": "2016-06-02T08:28:18Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 60246359,
     "avatarUrl": "https://avatars.githubusercontent.com/u/54801242?v=4",
@@ -1611,13 +1611,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 33286,
-      "forks": 1403,
+      "stars": 33380,
+      "forks": 1421,
       "language": "Rust",
-      "openIssues": 431,
-      "pushedAt": "2026-11-03T15:49:32Z",
+      "openIssues": 446,
+      "pushedAt": "2026-11-17T13:20:44Z",
       "createdAt": "2021-12-09T15:03:29Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 436658287,
     "avatarUrl": "https://avatars.githubusercontent.com/u/10982346?v=4",
@@ -1655,14 +1655,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 58917,
-      "forks": 7364,
+      "stars": 59381,
+      "forks": 7457,
       "language": "Go",
       "license": "MIT",
-      "openIssues": 2206,
-      "pushedAt": "2026-11-06T03:25:10Z",
+      "openIssues": 2188,
+      "pushedAt": "2026-11-30T10:23:38Z",
       "createdAt": "2016-11-01T02:13:26Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 72495579,
     "avatarUrl": "https://avatars.githubusercontent.com/u/12724356?v=4",
@@ -1700,14 +1700,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 48223,
-      "forks": 3085,
+      "stars": 48662,
+      "forks": 3183,
       "language": "JavaScript",
       "license": "MIT",
-      "openIssues": 1961,
-      "pushedAt": "2026-11-05T21:44:17Z",
+      "openIssues": 2014,
+      "pushedAt": "2026-11-30T15:10:43Z",
       "createdAt": "2022-09-27T20:51:45Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 542284380,
     "avatarUrl": "https://avatars.githubusercontent.com/u/114530840?v=4",
@@ -1745,13 +1745,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 45720,
-      "forks": 4967,
+      "stars": 45902,
+      "forks": 4996,
       "language": "Python",
-      "openIssues": 2230,
-      "pushedAt": "2026-11-06T03:39:59Z",
+      "openIssues": 2282,
+      "pushedAt": "2026-11-30T15:38:58Z",
       "createdAt": "2010-08-30T22:06:41Z",
-      "fetchedAt": "2026-11-06T05:26:42.930Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 873328,
     "avatarUrl": "https://avatars.githubusercontent.com/u/1396951?v=4",
@@ -1789,14 +1789,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 15671,
-      "forks": 3448,
+      "stars": 15961,
+      "forks": 3556,
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "openIssues": 274,
-      "pushedAt": "2026-11-06T10:05:49Z",
+      "openIssues": 257,
+      "pushedAt": "2026-11-30T03:23:04Z",
       "createdAt": "2023-03-12T16:28:56Z",
-      "fetchedAt": "2026-11-06T10:23:27.226Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 613010835,
     "avatarUrl": "https://avatars.githubusercontent.com/u/127681099?v=4",
@@ -1834,14 +1834,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 80762,
-      "forks": 6230,
+      "stars": 81020,
+      "forks": 6274,
       "language": "TypeScript",
       "license": "MIT",
-      "openIssues": 891,
-      "pushedAt": "2026-11-05T08:16:25Z",
+      "openIssues": 929,
+      "pushedAt": "2026-11-30T11:15:26Z",
       "createdAt": "2019-08-21T13:15:24Z",
-      "fetchedAt": "2026-11-06T10:23:32.364Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 203587744,
     "avatarUrl": "https://avatars.githubusercontent.com/u/56705483?v=4",
@@ -1879,14 +1879,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 27094,
-      "forks": 1029,
+      "stars": 27191,
+      "forks": 1039,
       "language": "C++",
       "license": "GPL-3.0",
-      "openIssues": 928,
-      "pushedAt": "2026-11-06T07:03:25Z",
+      "openIssues": 950,
+      "pushedAt": "2026-11-27T12:06:31Z",
       "createdAt": "2017-01-18T08:01:47Z",
-      "fetchedAt": "2026-11-06T10:23:34.865Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 79317191,
     "avatarUrl": "https://avatars.githubusercontent.com/u/19822348?v=4",
@@ -1924,14 +1924,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 55693,
-      "forks": 12108,
+      "stars": 55961,
+      "forks": 12094,
       "language": "TypeScript",
       "license": "MIT",
-      "openIssues": 215,
-      "pushedAt": "2026-11-06T10:09:17Z",
+      "openIssues": 307,
+      "pushedAt": "2026-11-30T15:35:24Z",
       "createdAt": "2013-05-04T11:09:13Z",
-      "fetchedAt": "2026-11-06T10:23:45.190Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 9852918,
     "avatarUrl": "https://avatars.githubusercontent.com/u/2178663?v=4",
@@ -1969,14 +1969,14 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 77716,
-      "forks": 14929,
-      "language": "TypeScript",
+      "stars": 78352,
+      "forks": 15057,
+      "language": "Go",
       "license": "AGPL-3.0",
-      "openIssues": 3315,
-      "pushedAt": "2026-11-06T10:23:41Z",
+      "openIssues": 3273,
+      "pushedAt": "2026-11-30T15:39:03Z",
       "createdAt": "2013-12-11T15:59:56Z",
-      "fetchedAt": "2026-11-06T10:23:47.660Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 15111821,
     "avatarUrl": "https://avatars.githubusercontent.com/u/7195757?v=4",
@@ -2014,13 +2014,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 40670,
-      "forks": 3596,
+      "stars": 41257,
+      "forks": 3755,
       "language": "Python",
-      "openIssues": 5070,
-      "pushedAt": "2026-11-06T10:24:01Z",
+      "openIssues": 3792,
+      "pushedAt": "2026-11-30T15:39:47Z",
       "createdAt": "2020-01-23T22:46:58Z",
-      "fetchedAt": "2026-11-06T10:24:50.831Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 235901813,
     "avatarUrl": "https://avatars.githubusercontent.com/u/60330232?v=4",
@@ -2058,13 +2058,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 30306,
-      "forks": 2415,
+      "stars": 30909,
+      "forks": 2466,
       "language": "TypeScript",
-      "openIssues": 872,
-      "pushedAt": "2026-11-06T09:27:34Z",
+      "openIssues": 898,
+      "pushedAt": "2026-11-30T14:55:27Z",
       "createdAt": "2022-08-05T13:50:00Z",
-      "fetchedAt": "2026-11-06T10:24:53.611Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 521655652,
     "avatarUrl": "https://avatars.githubusercontent.com/u/107880645?v=4",
@@ -2102,13 +2102,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 13216,
-      "forks": 2610,
+      "stars": 13323,
+      "forks": 2636,
       "language": "TypeScript",
-      "openIssues": 168,
-      "pushedAt": "2026-11-06T10:24:27Z",
+      "openIssues": 144,
+      "pushedAt": "2026-11-30T15:38:55Z",
       "createdAt": "2022-06-06T04:25:21Z",
-      "fetchedAt": "2026-11-06T10:24:56.012Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 500289888,
     "avatarUrl": "https://avatars.githubusercontent.com/u/105877416?v=4",
@@ -2146,13 +2146,13 @@
     "isEditorPick": false,
     "isHiddenGem": false,
     "stats": {
-      "stars": 40294,
-      "forks": 4526,
+      "stars": 40441,
+      "forks": 4575,
       "language": "TypeScript",
-      "openIssues": 123,
-      "pushedAt": "2026-11-06T10:08:12Z",
+      "openIssues": 101,
+      "pushedAt": "2026-11-30T15:34:50Z",
       "createdAt": "2021-08-26T15:22:44Z",
-      "fetchedAt": "2026-11-06T10:24:58.363Z"
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
     },
     "githubId": 400215964,
     "avatarUrl": "https://avatars.githubusercontent.com/u/77433905?v=4",
@@ -2189,26 +2189,26 @@
     "addedAt": "2026-11-06",
     "isEditorPick": false,
     "isHiddenGem": false,
+    "stats": {
+      "stars": 65661,
+      "forks": 5147,
+      "language": "TypeScript",
+      "openIssues": 217,
+      "pushedAt": "2026-11-30T15:29:18Z",
+      "createdAt": "2017-10-29T18:51:48Z",
+      "fetchedAt": "2026-11-30T15:39:33.909Z"
+    },
     "githubId": 108761645,
     "avatarUrl": "https://avatars.githubusercontent.com/u/50206778?v=4",
     "homepage": "https://nocodb.com",
     "score": {
+      "total": 0.9,
       "activity": 1,
-      "popularity": 1,
+      "license": 0,
       "metadata": 1,
       "readme": 1,
-      "license": 0,
       "issueHealth": 1,
-      "total": 0.9
-    },
-    "stats": {
-      "stars": 65436,
-      "forks": 5125,
-      "language": "TypeScript",
-      "openIssues": 581,
-      "pushedAt": "2026-11-06T05:08:02Z",
-      "createdAt": "2017-10-29T18:51:48Z",
-      "fetchedAt": "2026-11-06T10:25:01.125Z"
+      "popularity": 1
     }
   }
 ]

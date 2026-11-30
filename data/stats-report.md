@@ -1,14 +1,15 @@
 # Stats refresh report
 
-Generated: 2026-11-06T05:27:20.330Z
+Generated: 2026-11-30T15:39:49.594Z
 
 ## Summary
 
-- Curated repos: 39
-- Refreshed from the GitHub API: 0
-- Served from cache: 39
+- Curated repos: 49
+- Refreshed from the GitHub API: 49
+- Served from cache: 0
 - Archived upstream: 0
-- Missing a recognised licence: 12
+- Missing a recognised licence: 17
+- Rate limit remaining: 4951/5000 (49 requests used)
 
 ## Needs attention
 
